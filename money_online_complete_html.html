@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genera Dinero Online 2025 - Guía Completa y Actualizada</title>
+    <meta name="description" content="Las mejores formas de generar dinero online en 2025: IA, freelancing, ecommerce y más. Métodos verificados y actualizados para trabajar desde casa.">
+    <meta name="keywords" content="ganar dinero online, trabajar desde casa, freelance, IA, dropshipping, monetizar online">
+    <meta property="og:title" content="Genera Dinero Online 2025 - Guía Completa">
+    <meta property="og:description" content="12 métodos probados para generar ingresos online. Desde IA hasta e-commerce.">
+    <meta property="og:type" content="website">
+    
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+        }
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel">
+        const { useState, useEffect } = React;
+        
+        // Iconos simplificados usando SVG
+        const TrendingUp = () => (
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+            </svg>
+        );
+        
+        const Zap = () => (
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+        );
+        
+        const DollarSign = () => (
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+        );
+        
+        const Clock = () => (
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+        );
+        
+        const Users = () => (
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+        );
+        
+        const Sparkles = () => (
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+            </svg>
+        );
+        
+        const Star = () => (
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+            </svg>
+        );
+        
+        const Target = () => (
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+        );
+        
+        const Rocket = () => (
+            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+        );
+        
+        const ChevronRight = () => (
+            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+            </svg>
+        );
+
+        function MoneyOnlineHub() {
+          const [activeCategory, setActiveCategory] = useState('all');
+          const [searchTerm, setSearchTerm] = useState('');
+          const [viewCount, setViewCount] = useState(12847);
+
+          useEffect(() => {
+            const interval = setInterval(() => {
+              setViewCount(prev => prev + Math.floor(Math.random() * 3));
+            }, 5000);
+            return () => clearInterval(interval);
+          }, []);
+
+          const categories = [
+            { id: 'all', name: 'Todos', icon: Sparkles },
+            { id: 'ia', name: 'IA & Automatización', icon: Zap },
+            { id: 'freelance', name: 'Freelancing', icon: Users },
+            { id: 'contenido', name: 'Contenido Digital', icon: Star },
+            { id: 'ecommerce', name: 'E-commerce', icon: DollarSign },
+          ];
+
+          const opportunities = [
+            {
+              id: 1,
+              title: 'Monetiza con ChatGPT y Claude: Crea Servicios IA',
+              category: 'ia',
+              difficulty: 'Principiante',
+              potential: '$500-$3,000/mes',
+              time: '2-4 horas/día',
+              trending: true,
+              description: 'Ofrece servicios de escritura, análisis de datos, automatización de tareas usando IA. Demanda explosiva en 2025.',
+              steps: ['Domina prompts avanzados', 'Crea portfolio en Upwork/Fiverr', 'Especialízate en nicho (legal, marketing, etc)', 'Automatiza entregas con APIs'],
+              tags: ['IA', 'Alto Potencial', 'Tendencia 2025']
+            },
+            {
+              id: 2,
+              title: 'Consultor de Automatización con Make/Zapier',
+              category: 'ia',
+              difficulty: 'Intermedio',
+              potential: '$1,500-$8,000/mes',
+              time: '3-6 horas/día',
+              trending: true,
+              description: 'Empresas pagan bien por automatizar procesos. Integra IA, CRMs, marketing tools.',
+              steps: ['Aprende Make.com y n8n', 'Crea 3 automatizaciones demo', 'Contacta negocios locales', 'Cobra por proyecto + mantenimiento'],
+              tags: ['Automatización', 'B2B', 'Recurrente']
+            },
+            {
+              id: 3,
+              title: 'Creator en TikTok/Instagram: Monetiza tu Pasión',
+              category: 'contenido',
+              difficulty: 'Principiante',
+              potential: '$300-$10,000+/mes',
+              time: '1-3 horas/día',
+              trending: true,
+              description: 'Nichos específicos (finanzas, tech, educación) generan ingresos pasivos mediante patrocinios y afiliados.',
+              steps: ['Elige nicho rentable', 'Publica 3-5 videos/semana', 'Usa trending sounds + hooks', 'Monetiza: marcas, afiliados, productos'],
+              tags: ['Contenido', 'Viral', 'Escalable']
+            },
+            {
+              id: 4,
+              title: 'Dropshipping con IA: Encuentra Productos Ganadores',
+              category: 'ecommerce',
+              difficulty: 'Intermedio',
+              potential: '$1,000-$15,000/mes',
+              time: '4-8 horas/día',
+              trending: true,
+              description: 'Usa IA para analizar tendencias y crear anuncios. Shopify + TikTok Ads = combo ganador 2025.',
+              steps: ['Research con herramientas IA', 'Crea tienda Shopify', 'Valida producto con $100 en ads', 'Escala lo que funciona'],
+              tags: ['E-commerce', 'IA', 'Inversión Inicial']
+            },
+            {
+              id: 5,
+              title: 'Freelance de Edición con Capcut/Premiere',
+              category: 'freelance',
+              difficulty: 'Principiante',
+              potential: '$600-$4,000/mes',
+              time: '3-5 horas/día',
+              trending: false,
+              description: 'Creators necesitan editores. Aprende efectos virales y cobra por video editado.',
+              steps: ['Domina Capcut/Premiere', 'Crea reel de 10 muestras', 'Ofrece en Contra/Fiverr', 'Paquetes mensuales a creators'],
+              tags: ['Video', 'Alta Demanda', 'Creativo']
+            },
+            {
+              id: 6,
+              title: 'Vende Prompts y Plantillas de IA',
+              category: 'ia',
+              difficulty: 'Principiante',
+              potential: '$200-$2,000/mes',
+              time: '2-3 horas/día',
+              trending: true,
+              description: 'Plataformas como PromptBase pagan por prompts efectivos. Crea templates y véndelos.',
+              steps: ['Crea 20+ prompts específicos', 'Lista en PromptBase, Gumroad', 'Promociona en X/LinkedIn', 'Escala con bundles'],
+              tags: ['Pasivo', 'IA', 'Bajo Esfuerzo']
+            },
+            {
+              id: 7,
+              title: 'Afiliado de Productos Tech y SaaS',
+              category: 'contenido',
+              difficulty: 'Intermedio',
+              potential: '$500-$5,000/mes',
+              time: '2-4 horas/día',
+              trending: false,
+              description: 'Comisiones recurrentes de SaaS. Crea reviews, tutoriales y comparativas.',
+              steps: ['Únete a programas (Notion, HubSpot)', 'Blog + YouTube/TikTok', 'SEO para keywords compradoras', 'Email list para promociones'],
+              tags: ['Afiliados', 'Recurrente', 'SEO']
+            },
+            {
+              id: 8,
+              title: 'Consultor de Marketing con IA',
+              category: 'ia',
+              difficulty: 'Avanzado',
+              potential: '$2,000-$10,000/mes',
+              time: '4-6 horas/día',
+              trending: true,
+              description: 'Ayuda negocios a implementar IA en marketing: chatbots, personalización, análisis predictivo.',
+              steps: ['Certifícate en herramientas IA', 'Casos de estudio propios', 'Networking B2B agresivo', 'Cobra retainers mensuales'],
+              tags: ['B2B', 'Alto Valor', 'Consultoría']
+            },
+            {
+              id: 9,
+              title: 'Crea y Vende Cursos en Udemy/Hotmart',
+              category: 'contenido',
+              difficulty: 'Intermedio',
+              potential: '$300-$6,000/mes',
+              time: '20-40 hrs iniciales',
+              trending: false,
+              description: 'Ingreso pasivo. Enseña habilidades prácticas (Excel, IA, marketing digital).',
+              steps: ['Valida demanda en Udemy', 'Graba curso 2-4 horas', 'Optimiza SEO del curso', 'Promociona en redes'],
+              tags: ['Pasivo', 'Educación', 'Escalable']
+            },
+            {
+              id: 10,
+              title: 'Print on Demand con Diseños IA',
+              category: 'ecommerce',
+              difficulty: 'Principiante',
+              potential: '$300-$3,000/mes',
+              time: '2-4 horas/día',
+              trending: true,
+              description: 'Usa MidJourney/DALL-E para crear diseños únicos. Vende en Etsy, Redbubble, Amazon.',
+              steps: ['Genera diseños con IA', 'Sube a Printful/Printify', 'Lista en marketplaces', 'Test multiple diseños'],
+              tags: ['IA', 'Pasivo', 'Sin Inventario']
+            },
+            {
+              id: 11,
+              title: 'Desarrollador Web Freelance No-Code',
+              category: 'freelance',
+              difficulty: 'Intermedio',
+              potential: '$800-$5,000/mes',
+              time: '3-6 horas/día',
+              trending: false,
+              description: 'Crea sitios con Webflow, Framer. Negocios locales pagan bien por presencia online.',
+              steps: ['Domina Webflow/Framer', 'Portfolio de 5 sitios', 'Google My Business local', 'Cobra $500-$2k por sitio'],
+              tags: ['No-Code', 'Local', 'Alta Demanda']
+            },
+            {
+              id: 12,
+              title: 'Community Manager con Gestión IA',
+              category: 'freelance',
+              difficulty: 'Principiante',
+              potential: '$600-$3,500/mes',
+              time: '2-4 horas/día',
+              trending: true,
+              description: 'Maneja redes de negocios usando IA para contenido. 5-10 clientes = ingreso sólido.',
+              steps: ['Ofrece paquete completo', 'Usa IA para agendar contenido', 'Cobra $300-700/cliente/mes', 'Automatiza máximo posible'],
+              tags: ['Social Media', 'B2B', 'Recurrente']
+            }
+          ];
+
+          const filteredOpportunities = opportunities.filter(opp => {
+            const matchesCategory = activeCategory === 'all' || opp.category === activeCategory;
+            const matchesSearch = opp.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+                                 opp.description.toLowerCase().includes(searchTerm.toLowerCase());
+            return matchesCategory && matchesSearch;
+          });
+
+          const getDifficultyColor = (difficulty) => {
+            switch(difficulty) {
+              case 'Principiante': return 'bg-green-100 text-green-800';
+              case 'Intermedio': return 'bg-yellow-100 text-yellow-800';
+              case 'Avanzado': return 'bg-red-100 text-red-800';
+              default: return 'bg-gray-100 text-gray-800';
+            }
+          };
+
+          return (
+            <div className="min-h-screen bg-gradient-to-br from-purple-50 via-blue-50 to-pink-50">
+              {/* Header Hero */}
+              <div className="bg-gradient-to-r from-purple-600 via-blue-600 to-pink-600 text-white">
+                <div className="max-w-7xl mx-auto px-4 py-16">
+                  <div className="text-center">
+                    <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6">
+                      <Sparkles />
+                      <span className="text-sm font-medium">Actualizado 2025 • {viewCount.toLocaleString()} visitantes hoy</span>
+                    </div>
+                    <h1 className="text-5xl font-bold mb-4">
+                      Genera Dinero Online en 2025
+                    </h1>
+                    <p className="text-xl text-purple-100 mb-8 max-w-3xl mx-auto">
+                      Las mejores oportunidades probadas para ganar dinero desde casa. IA, Freelancing, E-commerce y más.
+                    </p>
+                    <div className="flex flex-wrap justify-center gap-4 text-sm">
+                      <div className="flex items-center gap-2 bg-white/20 px-4 py-2 rounded-lg">
+                        <TrendingUp />
+                        <span>Métodos Verificados</span>
+                      </div>
+                      <div className="flex items-center gap-2 bg-white/20 px-4 py-2 rounded-lg">
+                        <Zap />
+                        <span>Resultados Reales</span>
+                      </div>
+                      <div className="flex items-center gap-2 bg-white/20 px-4 py-2 rounded-lg">
+                        <Target />
+                        <span>Para Todos los Niveles</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Search & Filters */}
+              <div className="max-w-7xl mx-auto px-4 -mt-8">
+                <div className="bg-white rounded-2xl shadow-xl p-6">
+                  <input
+                    type="text"
+                    placeholder="Buscar oportunidades... (ej: IA, freelance, ecommerce)"
+                    className="w-full px-6 py-4 text-lg border-2 border-gray-200 rounded-xl focus:border-purple-500 focus:outline-none mb-6"
+                    value={searchTerm}
+                    onChange={(e) => setSearchTerm(e.target.value)}
+                  />
+                  
+                  <div className="flex flex-wrap gap-3">
+                    {categories.map(cat => {
+                      const Icon = cat.icon;
+                      return (
+                        <button
+                          key={cat.id}
+                          onClick={() => setActiveCategory(cat.id)}
+                          className={`flex items-center gap-2 px-5 py-3 rounded-xl font-medium transition-all ${
+                            activeCategory === cat.id
+                              ? 'bg-gradient-to-r from-purple-600 to-blue-600 text-white shadow-lg scale-105'
+                              : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                          }`}
+                        >
+                          <Icon />
+                          {cat.name}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              </div>
+
+              {/* Opportunities Grid */}
+              <div className="max-w-7xl mx-auto px-4 py-12">
+                <div className="mb-8">
+                  <h2 className="text-3xl font-bold text-gray-900 mb-2">
+                    {filteredOpportunities.length} Oportunidades Disponibles
+                  </h2>
+                  <p className="text-gray-600">Comienza hoy y ve resultados en semanas, no años</p>
+                </div>
+
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                  {filteredOpportunities.map(opp => (
+                    <div
+                      key={opp.id}
+                      className="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden group border-2 border-transparent hover:border-purple-200"
+                    >
+                      {/* Card Header */}
+                      <div className="p-6 pb-4">
+                        <div className="flex items-start justify-between mb-3">
+                          <span className={`px-3 py-1 rounded-full text-xs font-semibold ${getDifficultyColor(opp.difficulty)}`}>
+                            {opp.difficulty}
+                          </span>
+                          {opp.trending && (
+                            <div className="flex items-center gap-1 bg-red-100 text-red-700 px-3 py-1 rounded-full text-xs font-bold">
+                              <TrendingUp />
+                              TENDENCIA
+                            </div>
+                          )}
+                        </div>
+
+                        <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-purple-600 transition-colors">
+                          {opp.title}
+                        </h3>
+                        
+                        <p className="text-gray-600 text-sm mb-4 line-clamp-2">
+                          {opp.description}
+                        </p>
+
+                        {/* Stats */}
+                        <div className="grid grid-cols-2 gap-3 mb-4">
+                          <div className="bg-green-50 p-3 rounded-lg">
+                            <div className="flex items-center gap-2 text-green-700 mb-1">
+                              <DollarSign />
+                              <span className="text-xs font-semibold">Potencial</span>
+                            </div>
+                            <p className="text-sm font-bold text-green-900">{opp.potential}</p>
+                          </div>
+                          <div className="bg-blue-50 p-3 rounded-lg">
+                            <div className="flex items-center gap-2 text-blue-700 mb-1">
+                              <Clock />
+                              <span className="text-xs font-semibold">Tiempo</span>
+                            </div>
+                            <p className="text-sm font-bold text-blue-900">{opp.time}</p>
+                          </div>
+                        </div>
+
+                        {/* Tags */}
+                        <div className="flex flex-wrap gap-2 mb-4">
+                          {opp.tags.map((tag, idx) => (
+                            <span
+                              key={idx}
+                              className="text-xs bg-purple-100 text-purple-700 px-2 py-1 rounded-md font-medium"
+                            >
+                              {tag}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+
+                      {/* Steps */}
+                      <div className="bg-gray-50 p-6 pt-4">
+                        <h4 className="font-bold text-sm text-gray-900 mb-3 flex items-center gap-2">
+                          <Rocket />
+                          Pasos para Comenzar:
+                        </h4>
+                        <ol className="space-y-2">
+                          {opp.steps.map((step, idx) => (
+                            <li key={idx} className="flex items-start gap-2 text-sm text-gray-700">
+                              <span className="flex-shrink-0 w-5 h-5 bg-purple-600 text-white rounded-full flex items-center justify-center text-xs font-bold">
+                                {idx + 1}
+                              </span>
+                              <span>{step}</span>
+                            </li>
+                          ))}
+                        </ol>
+                      </div>
+
+                      {/* CTA */}
+                      <div className="p-6 pt-4">
+                        <button className="w-full bg-gradient-to-r from-purple-600 to-blue-600 text-white py-3 rounded-xl font-bold hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2 group">
+                          Comenzar Ahora
+                          <ChevronRight />
+                        </button>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Footer CTA */}
+              <div className="bg-gradient-to-r from-purple-900 via-blue-900 to-pink-900 text-white py-16">
+                <div className="max-w-4xl mx-auto px-4 text-center">
+                  <h2 className="text-4xl font-bold mb-4">
+                    ¿Listo para Transformar tu Vida Financiera?
+                  </h2>
+                  <p className="text-xl text-purple-200 mb-8">
+                    Miles de personas ya están generando ingresos con estos métodos. Tú puedes ser el próximo.
+                  </p>
+                  <div className="flex flex-wrap justify-center gap-4">
+                    <button className="bg-white text-purple-900 px-8 py-4 rounded-xl font-bold hover:bg-purple-100 transition-all shadow-xl">
+                      Ver Todas las Oportunidades
+                    </button>
+                    <button className="bg-purple-700 text-white px-8 py-4 rounded-xl font-bold hover:bg-purple-600 transition-all border-2 border-purple-400">
+                      Únete a la Comunidad
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              {/* Footer */}
+              <footer className="bg-gray-900 text-gray-400 py-8">
+                <div className="max-w-7xl mx-auto px-4 text-center">
+                  <p className="text-sm">
+                    © 2025 Hub de Dinero Online. Información educativa. Los resultados pueden variar según esfuerzo y dedicación.
+                  </p>
+                </div>
+              </footer>
+            </div>
+          );
+        }
+
+        ReactDOM.render(<MoneyOnlineHub />, document.getElementById('root'));
+    </script>
+</body>
+</html>
